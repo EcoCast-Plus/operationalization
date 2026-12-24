@@ -74,7 +74,7 @@
     "href": "west_coast/lbst_cmems.html",
     "title": "Leatherback CMEMS model",
     "section": "",
-    "text": "The most recent map products from the model are shown below, in addition to an interactive map of the latest prediction.\nStatus of environmental products from CMEMS:"
+    "text": "The most recent map products from the model are shown below, in addition to an interactive map of the latest prediction.\nStatus of environmental products from CMEMS:\nfor (i in seq_along(badge)) {\n  cat(\"- \")\n  cat(paste0(names(badge)[i], \": \"))\n  cat(paste(badge[[i]], \"\\n\"))\n}"
   },
   {
     "objectID": "west_coast/lbst_cmems.html#latest-map-products",
